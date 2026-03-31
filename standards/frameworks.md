@@ -29,8 +29,8 @@ A structured overview of globally recognized Governance, Risk, and Compliance (G
 | PDPA (Personal Data Protection Act 2010) | Law / Regulation | Governs processing of personal data in commercial transactions | Data privacy compliance | Department of Personal Data Protection (JPDP) | https://www.pdp.gov.my |
 | RMiT (Risk Management in Technology) | Regulatory Framework | Comprehensive technology risk management guidelines for financial institutions | Banking / financial cybersecurity & risk governance | Bank Negara Malaysia (BNM) | https://www.bnm.gov.my |
 | BNM Cyber Resilience Framework | Regulatory Guidance | Enhances cyber resilience for financial institutions | SOC, incident response, resilience | Bank Negara Malaysia | https://www.bnm.gov.my |
-| MyDIGITAL / National Cyber Security Strategy | National Strategy | National-level cybersecurity direction and priorities | Strategic alignment, public sector | Malaysian Government | https://www.malaysia.gov.my |
-| CyberSecurity Malaysia Frameworks | Guidance | National cybersecurity technical and advisory resources | Awareness, implementation guidance | CyberSecurity Malaysia | https://www.cybersecurity.my |
+| Malaysia Cyber Security Strategy 2020-2024 | National Strategy | National-level cybersecurity direction and priorities | Strategic alignment, public sector | Malaysian Government | https://www.nacsa.gov.my/ |
+| CyberSecurity Malaysia Frameworks | Guidance | National cybersecurity technical and advisory resources | Awareness, implementation guidance | CyberSecurity Malaysia | https://www.nacsa.gov.my/act854.php, https://zulrafique.com.my/article-sample.php?id=2248|
 
 
 
